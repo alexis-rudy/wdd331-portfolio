@@ -7,9 +7,9 @@ header {
     flex-direction: row;
     justify-content:flex-start;
     svg {
-        border: 1px solid var(--color-border);
+        /* border: 1px solid var(--color-border);
         border-radius: calc(var(--radius-lg) * 2);
-        background-color: color-mix(in srgb, var(--color-border) 50%, white);
+        background-color: color-mix(in srgb, var(--color-border) 50%, white); */
     }
 }
 .resume-head { 
