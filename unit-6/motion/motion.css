@@ -47,7 +47,7 @@ body {
     }
     @media (prefers-reduced-motion: no-preference) {
       display: inline-block;
-      animation: pulse 5s ease-in-out infinite;
+      animation: pulse 5s ease-in-out alternate infinite;
       color: green;
     }
   }
@@ -157,9 +157,6 @@ body {
   }
   50% {
     opacity: 0.5;
-  }
-  100% {
-    opacity: 1;
   }
 }
 
