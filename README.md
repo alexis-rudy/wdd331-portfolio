@@ -74,12 +74,21 @@ Open `index.html` or one of the unit pages in a browser to view the site locally
 ## Pages
 
 - [Home](index.html)
+- [Contrast Color Demo](contrast-color/index.html)
 - [Custom Properties and Nesting](unit-1/custom-properties/index.html)
 - [Layered Components](unit-2/layered-components/index.html)
-- [Effects](unit-3/visual-effects/index.html)
-- Grid Layouts
-    - [Cards](unit-4/grid-layouts/cards.html)
-    - [Editorial](unit-4/grid-layouts/editorial.html)
-    - [Display Contents](unit-4/grid-layouts/display-contents.html)
-- [Print](unit-5/print/index.html)
-- [Motion and Animation](unit-5/index.html)
+- Unit 3
+  - [Visual Effects](unit-3/visual-effects/index.html)
+  - [Clip Path Demo](unit-3/clip-path/index.html)
+  - [Mask Image Demo](unit-3/mask-image/index.html)
+- Unit 4
+  - [Grid Layouts: Cards](unit-4/grid-layouts/cards.html)
+  - [Grid Layouts: Editorial](unit-4/grid-layouts/editorial.html)
+  - [Display Contents Demo](unit-4/display-contents/display-contents.html)
+  - [CSS Grid Masonry Demo](unit-4/masonry/masonry.html)
+  - [Container Query Demo](unit-4/advanced/container-demo.html)
+  - [Sticky Position Demo](unit-4/advanced/sticky-demo.html)
+- Unit 5: Print
+  - [Contact](unit-5/print/contact.html)
+  - [Resume](unit-5/print/resume.html)
+- [Activity Dashboard](unit-6/motion/index.html)
