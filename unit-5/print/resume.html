@@ -9,6 +9,10 @@
   </head>
   <body>
     <svg xmlns="http://www.w3.org/2000/svg" style="display: none;" aria-hidden="true">
+      <symbol id="home" viewBox="0 0 24 24">
+        <title>home</title>
+        <path d="M14 17v1a3 3 0 0 0 6 0v-6.185a4 4 0 0 0-1.366-3.01l-4-3.5a4 4 0 0 0-5.268 0l-4 3.5A4 4 0 0 0 4 11.815V18a3 3 0 0 0 6 0v-1a2 2 0 1 1 4 0"/>
+      </symbol>
       <symbol id="icon-phone" viewBox="0 0 24 24">
         <title>phone</title>
         <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/>
@@ -34,7 +38,16 @@
     </svg>
 
     <header>
-      <h1>Alexis Rudy</h1>
+      <section class="print-header">
+        <a href="../../index.html" class="home-link">
+          <svg width="2em" height="2em" aria-hidden="true"><use href="#home"/></svg>
+        </a>
+      </section>
+    </header>
+
+    <main>
+        <section class="resume-head">
+          <h1>Alexis Rudy</h1>
       <p>Software Engineering · Web Development</p>
       <address>
         <svg width="1em" height="1em" aria-hidden="true"><use href="#icon-phone"/></svg>
@@ -45,10 +58,7 @@
         <a href="https://www.linkedin.com/in/alexis-rudy/">LinkedIn</a> |
         <svg width="1em" height="1em" aria-hidden="true"><use href="#icon-github"/></svg>
         <a href="https://github.com/alexis-rudy">GitHub</a>
-      </address>
-    </header>
-
-    <main>
+      </address></section>
       <section class="education">
         <h3>Brigham Young University–Idaho</h3>
         <div>
