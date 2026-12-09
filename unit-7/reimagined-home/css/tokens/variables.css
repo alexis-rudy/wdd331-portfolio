@@ -1,4 +1,4 @@
-@layer tokens {
+@layer tokens; 
   :root {
     /* Spacing: at least sm, md, lg */
     --spacing-xs: 4px;
@@ -73,4 +73,3 @@
       0 16px 32px oklch(0.2 0 0 / 0.07),
       0 24px 48px oklch(0.2 0 0 / 0.05);
   }
-}
