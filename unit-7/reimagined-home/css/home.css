@@ -1,0 +1,21 @@
+.quick-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--spacing-small);
+  text-decoration: none;
+  color: var(--linkTextColor);
+  &:visited {
+    color: var(--color-link-visited);
+  }
+  &:hover,
+  &:focus-visible {
+    color: var(--linkHoverColor);
+    transition: transform 700ms ease-in;
+    img {
+           transform: translateY(-4px);
+
+    }
+  }
+}

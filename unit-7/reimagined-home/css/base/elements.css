@@ -3,7 +3,10 @@
 *
 */
 a {
-  color: var(--color-link);
+  color: var(--primaryLinkColor);
+}
+a:visited {
+  color: var(--color-link-visited);
 }
 
 a:hover {
@@ -17,6 +20,25 @@ body {
   font-size: var(--font-size-body);
   line-height: var(--line-height-body);
   padding: var(--spacing-lg);
+}
+button {
+  border-radius: var(--buttonBorderRadius);
+  padding: var(--spacing-sm) var(--spacing-md);
+  font-size: var(--font-size-body);
+  cursor: pointer;
+}
+.primary{
+  background-color: var(--primaryButtonBgColor);
+  color: var(--primaryButtonTextColor);
+  border: var(--buttonBorderWidth) solid var(--primaryButtonBorderColor);
+    &:hover {
+    background-color: var(--primaryButtonHoverColor);
+  }
+}
+.secondary{
+  background-color: var(--secondaryButtonBgColor);
+  color: var(--secondaryButtonTextColor);
+  border: var(--buttonBorderWidth) solid var(--secondaryButtonBorderColor);
 }
 
 h1 {
@@ -54,6 +76,14 @@ h6 {
   font-size: var(--font-size-supporting);
   line-height: var(--line-height-supporting);
 }
+nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--navBgColor);
+  color: var(--navTextColor);
+  }
 
 ul {
     display: flex;
@@ -64,3 +94,23 @@ ul {
       text-decoration: none;
     }
   }
+.container {
+  display: flex;
+  flex-direction:row;
+  justify-content:space-between;
+}
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: var(--spacing-small);
+  padding: var(--spacing-medium) 0;
+  width: 100%;
+  margin: 0;
+  background-color: var(--footerBgColor);
+  color: var(--footerTextColor);
+  a {
+    color: var(--footerLinkTextColor);
+    text-decoration: none;
+  }
+}
