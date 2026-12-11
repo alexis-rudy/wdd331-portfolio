@@ -42,12 +42,6 @@
         --linkTextColor: light-dark(#006eb6, #7fc2f4);
         --linkHoverColor: light-dark(#1764aa, #add7f7);
 
-        --containerMaxWidth: 1240px;
-        --containerXlMaxWidth: 1440px;
-        --containerNarrowWidth: 800px;
-        --gap: 20px;
-        --verticalGap: var(--gap);
-
         --siteBgColor: light-dark(#ffffff, #121212);
         --backgroundColor: light-dark(#ffffff, #121212);
         --borderColor: light-dark(#006eb6, #69b7ef);
@@ -62,9 +56,6 @@
         --footerTextColor: light-dark(#ffffff, #f2f2f2);
         --footerLinkTextColor: var(--secondaryTextColor);
 
-        --buttonBorderWidth: 1.5px;
-        --buttonBorderRadius: 5px;
-
         --primaryButtonBgColor: light-dark(#006eb6, #69b7ef);
         --primaryButtonBorderColor: light-dark(#006eb6, #69b7ef);
         --primaryButtonTextColor: light-dark(#ffffff, #101820);
@@ -73,10 +64,6 @@
         --secondaryButtonBgColor: light-dark(#656565, #b0b0b0);
         --secondaryButtonBorderColor: light-dark(#656565, #b0b0b0);
         --secondaryButtonTextColor: light-dark(#ffffff, #101010);
-
-        --primaryHeadlineFont: acumin-pro-semi-condensed;
-        --bodyFont: acumin-pro;
-        --serif: freight-micro-pro;
 
         --live: #ee0120;
         --gray: #d4d4d4;

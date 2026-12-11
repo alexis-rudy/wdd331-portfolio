@@ -5,16 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Home | BYU-I</title>
     <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/home.css" />
   </head>
   <body>
-        <svg xmlns="http://www.w3.org/2000/svg" style="display: none;" aria-hidden="true"></svg>
-
     <header>
       <img src="assets/assets/png/32x32_logo.png" alt="BYU-I Logo" class="logo" />
       <nav>
+        <ul class="nav-links">
+          <li><button class="primary">Apply</button></li>
+          <li><button class="secondary">Request More Info</button></li>
+        </ul>
         <details class="theme-menu">
           <summary class="theme-control">
-            <span class="visually-hidden">Color Scheme</span>
+            <span class="visually-hidden"></span>
           </summary>
           <div
             class="theme-extra"
@@ -22,24 +25,34 @@
             aria-label="Choose color scheme">
             <label class="theme-control theme-pick" data-theme-pick="light">
               <input type="radio" name="theme-preference" value="light" />
-              <span aria-hidden="true">&#9788;&#65039;</span>
-              <span class="visually-hidden">Light</span>
+              <span aria-hidden="true">&#9788;</span>
             </label>
-            <label class="theme-control theme-pick" data-theme-pick="dark">
+            <!-- <label class="theme-control theme-pick" data-theme-pick="dark">
               <input name="theme-preference" type="radio" value="dark" />
               <span aria-hidden="true">&#127766;</span>
-              <span class="visually-hidden">Dark</span>
-            </label>
+            </label> -->
             <label
               class="theme-control theme-pick"
               data-theme-pick="system"
               checked>
               <input name="theme-preference" type="radio" value="system" />
               <span aria-hidden="true">&#127766;</span>
-              <span class="visually-hidden">System</span>
+
             </label>
           </div>
         </details>
+        <!-- <div class="more-button">
+          <button aria-expanded="false" aria-controls="more-menu">
+            <span class="visually-hidden">More</span>
+          </button>
+          <ul id="more-menu" class="more-menu" hidden>
+            <li><a href="#">Academics</a></li>
+            <li><a href="#">Campus Life</a></li>
+            <li><a href="#">Costs & Aid</a></li>
+            <li><a href="#">Admissions</a></li>
+            <li><a href="#">About BYU-I</a></li>
+          </ul> -->
+        </div>
       </nav>
     </header>
     <main>
@@ -50,37 +63,63 @@
           <h1>Student-Focused.</h1>
           <h2>Welcome to BYU-Idaho.</h2>
         </section>
-        <section class="quick-links container">
-              <a href="#">
-                <img class="icon" src="assets/assets/svg/envenlope.svg" alt="Apply Icon" />
-                <span class="quick-link-text">Apply</span>
-              </a>
-              <a href="#">
-                  <img class="icon" src="assets/assets/svg/clipboard.svg" alt="Explore Icon" class="icon" />
-                <span class="quick-link-text">Explore Majors</span>
-              </a>
-              <a href="#">
-                <img class="icon" src="assets/assets/svg/graduation_cap.svg" alt="Admissions Icon" />
-                <span class="quick-link-text">Admissions</span>
-              </a>
-              <a href="#">
-                <img class="icon" src="assets/assets/svg/calc.svg" alt="Costs & Aid Icon" />
-                <span class="quick-link-text">Costs & Aid</span>
-              </a>
-              <a href="#">
-                <img class="icon" src="assets/assets/svg/money.svg" alt="Scholarships Icon" />
-                <span class="quick-link-text">Scholarships</span>
-              </a>
-              <a href="#">
-                <img class="icon" src="assets/assets/svg/spori.svg" alt="Visit Campus Icon" />
-                <span class="quick-link-text">Visit Campus</span>
-              </a>
-        </section>
+      </section>
+      <section class="quick-links container">
+            <a href="#" class="quick-link">
+              <svg class="icon" aria-hidden="true">
+                <use href="assets/assets/svg/clipboard.svg"/></svg>
+              <span class="quick-link-text">Apply</span>
+            </a>
+            <a href="#" class="quick-link">
+              <svg class="icon" aria-hidden="true">
+                <use href="assets/assets/svg/graduation_cap.svg"/></svg>
+              <span class="quick-link-text">Admissions</span>
+            </a>
+            <a href="#" class="quick-link">
+              <svg class="icon" aria-hidden="true">
+                <use href="assets/assets/svg/calc.svg"/></svg>
+              <span class="quick-link-text">Costs & Aid</span>
+            </a>
+            <a href="#" class="quick-link">
+              <svg class="icon" aria-hidden="true">
+                <use href="assets/assets/svg/money.svg"/></svg>
+              <span class="quick-link-text">Scholarships</span>
+            </a>
+            <a href="#" class="quick-link">
+              <svg class="icon" aria-hidden="true">
+                <use href="assets/assets/svg/spori.svg"/></svg>
+              <span class="quick-link-text">Visit Campus</span>
+            </a>
+      </section>
+      <section class="discipleship container">
+        <h3>Christ-Centered Discipleship</h3>
+        <p>At BYU-I, we are committed to helping you grow in your faith and develop as a disciple of Jesus Christ.</p>
+        <a href="#" class="discipleship-link">Learn More</a>
+        <a href="#" class="discipleship-link">Devotional Schedule</a>
+      </section>
+      <section class="to-do">
+        <h3>What's there to do in Rexburg, anyway?</h3>
+        <div class="activity container">
+          <h4>Campus Life</h4>
+          <p>
+            Ever wanted to get front row seats to a concert?
+            Or maybe you want to see the world famous Yellowstone National Park?
+            At BYU-I, you can do both and more!
+          </p>
+        </div>
+        <div class="housing container">
+          <h4>Housing</h4>
+          <p>
+            With over 70 different student housing options, you can easily find
+            a home that helps you grow spiritually, academically, and socially. 
+          </p>
+          <a href="#" class="housing-link">Housing Portal</a>
+        </div>
       </section>
     </main>
     <footer>
       <h4>This is a student project, not an official BYU-Idaho website.</h4>
-      <img src="#" alt="BYU-I Logo" class="logo" />
+      <img src="assets/assets/svg/byui_logo.svg" alt="BYU-I Logo" class="logo" />
       <ul></ul>
       <ul class="social-media icon"></ul>
     </footer>
