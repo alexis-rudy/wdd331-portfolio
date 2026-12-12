@@ -19,7 +19,11 @@ body {
   background-color: var(--color-bg);
   font-size: var(--font-size-body);
   line-height: var(--line-height-body);
-  padding: var(--spacing-lg);
+  header {
+  box-shadow: var(--shadow-level-1);
+    background-color: var(--headerBgColor);
+    color: var(--headerTextColor);
+  }
 }
 button {
   border-radius: var(--buttonBorderRadius);
