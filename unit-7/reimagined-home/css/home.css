@@ -1,3 +1,48 @@
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("../fonts/space-grotesk-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: var(--font-family-body);
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-body);
+  background-color: var(--siteBgColor);
+  color: var(--primaryTextColor);
+}
+
+.glass-section {
+  box-shadow: var(--shadow-level-2);
+}
+
+.glass-panel {
+  background: light-dark(rgba(255, 255, 255, 0.2), rgba(0, 0, 0, 0.2));
+  backdrop-filter: blur(4.5px) saturate(1.2);
+  color: black;
+
+  @media (prefers-reduced-motion: reduce) {
+    backdrop-filter: none;
+  }
+}
+
+.hero-text {
+  color: white;
+  text-align: center;
+
+  h1 {
+    text-shadow: var(--shadow-level-1);
+    font-size: calc(var(--font-size-display) * 1.5);
+  }
+
+  h2 {
+    text-shadow: var(--shadow-level-1);
+    font-style: italic;
+  }
+}
+
 .quick-link {
   display: flex;
   flex-direction: column;
