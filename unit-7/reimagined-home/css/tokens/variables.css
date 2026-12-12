@@ -76,9 +76,9 @@
   --gap: 20px;
   --verticalGap: var(--gap);
 
-        --buttonBorderWidth: 1.5px;
-        --buttonBorderRadius: 5px;
-                --primaryHeadlineFont: acumin-pro-semi-condensed;
-        --bodyFont: acumin-pro;
-        --serif: freight-micro-pro;
+  --buttonBorderWidth: 1.5px;
+  --buttonBorderRadius: 5px;
+  --primaryHeadlineFont: acumin-pro-semi-condensed;
+  --bodyFont: acumin-pro;
+  --serif: freight-micro-pro;
 }
