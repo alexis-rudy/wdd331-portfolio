@@ -4,6 +4,7 @@
 */
 a {
   color: var(--primaryLinkColor);
+  text-decoration: none;
 }
 a:visited {
   color: var(--color-link-visited);
@@ -44,7 +45,15 @@ button {
   color: var(--secondaryButtonTextColor);
   border: var(--buttonBorderWidth) solid var(--secondaryButtonBorderColor);
 }
-
+.card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-md);
+  box-shadow: var(--shadow-level-2);
+  margin: var(--spacing-md);
+}
 h1 {
   font-family: var(--font-family-heading);
   font-size: var(--font-size-display);
@@ -105,16 +114,34 @@ ul {
 }
 footer {
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
   gap: var(--spacing-small);
-  padding: var(--spacing-medium) 0;
+  /* padding: var(--spacing-medium); */
   width: 100%;
   margin: 0;
   background-color: var(--footerBgColor);
   color: var(--footerTextColor);
-  a {
-    color: var(--footerLinkTextColor);
-    text-decoration: none;
+  ul {
+    display: flex;
+  flex-direction: column;
+  text-align: center;
+  }
+  .social-media {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: var(--spacing-small);
+    li {
+      list-style: none;
+      text-decoration: none;
+      a {
+        color: var(--footerTextColor);
+        &:hover {
+          color: var(--primaryColor);
+        }
+      }
+    }
   }
 }
