@@ -1,21 +1,9 @@
-@font-face {
-  font-family: "Space Grotesk";
-  src: url("../fonts/space-grotesk-600.woff2") format("woff2");
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-
 body {
   font-family: var(--font-family-body);
   font-size: var(--font-size-body);
   line-height: var(--line-height-body);
   background-color: var(--siteBgColor);
   color: var(--primaryTextColor);
-}
-
-.glass-section {
-  box-shadow: var(--shadow-level-2);
 }
 
 .glass-panel {
@@ -43,7 +31,20 @@ body {
   }
 }
 
-.quick-link {
+.quick-links {
+  display: flex;
+  justify-content:space-around;
+  align-items: center;
+  padding: var(--spacing-lg);
+  background-color: var(--gray);
+  height: 55vh;
+  @media (max-width: 600px) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--spacing-md);
+  }
+
+  .quick-link {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -59,8 +60,74 @@ body {
     color: var(--linkHoverColor);
     transition: transform 700ms ease-in;
     img {
-           transform: translateY(-4px);
-
+      transform: translateY(-4px);
+      }
+    }
+  }
+}
+  @container main (min-width: 600px) {
+  .discipleship {
+    position: relative;
+    z-index: 1;
+  }
+}
+.discipleship {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-small);
+  padding: var(--spacing-lg);
+  color: var(--primaryTextColor);
+  background-color: var(--secondaryColor);
+  margin: calc(var(--spacing-lg) * 2);
+  img {
+    max-width: 100%;
+    height: auto;
+    position: relative;
+    top: -50px;
+    }
+  h3 {
+    font-size: var(--font-size-heading);
+    line-height: var(--line-height-heading);
+    margin: var(--spacing-small);
+    padding: var(--spacing-small);
+  }
+  p {
+    font-size: var(--font-size-body);
+    line-height: var(--line-height-body);
+    margin: var(--spacing-small);
+    padding: var(--spacing-small);
+  }
+}
+.to-do {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%)));
+  grid-template-rows: 200px repeat(2, fit-content);
+  h3 {
+    font-size: var(--font-size-heading);
+    line-height: var(--line-height-heading);
+    margin: var(--spacing-small);
+    padding: var(--spacing-small);
+    text-align: center;
+  }
+  @supports (grid-template-rows: subgrid) {
+    .card {
+        display: grid;
+        grid-row: span 3;
+        grid-template-rows: subgrid;
+        }
+      }
+  .card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: var(--spacing-md);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-level-2);
+    background-color: var(--backgroundColor);
+    img {
+      max-width: 100%;
+      height: auto;
     }
   }
 }
