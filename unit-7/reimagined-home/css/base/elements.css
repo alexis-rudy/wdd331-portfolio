@@ -94,6 +94,7 @@ nav {
   flex-direction: row;
   justify-content: space-between;
   align-items: center;
+  /* gap: var(--spacing-md); */
   background-color: var(--navBgColor);
   color: var(--navTextColor);
   }
@@ -128,20 +129,25 @@ footer {
   flex-direction: column;
   text-align: center;
   }
+}
   .social-media {
     display: flex;
     flex-direction: row;
     justify-content: center;
-    gap: var(--spacing-small);
+    gap: var(--spacing-md);
     li {
       list-style: none;
       text-decoration: none;
       a {
         color: var(--footerTextColor);
+        .footer-icon {
+          width: var(--icon-size-sm);
+          height: var(--icon-size-sm);
+          fill: black;
+        }
         &:hover {
           color: var(--primaryColor);
         }
       }
     }
   }
-}

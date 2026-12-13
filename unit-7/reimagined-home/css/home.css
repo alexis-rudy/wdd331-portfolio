@@ -53,7 +53,7 @@ body {
   text-decoration: none;
   color: var(--linkTextColor);
   &:visited {
-    color: var(--color-link-visited);
+    color: var(--linkTextColor);
   }
   &:hover,
   &:focus-visible {
@@ -65,6 +65,17 @@ body {
     }
   }
 }
+
+html:has(input[name="theme-preference"][value="dark"]:checked) .quick-links {
+  .quick-link,
+  .quick-link:visited,
+  .quick-link:hover,
+  .quick-link:focus-visible,
+  .quick-link .icon {
+    color: white;
+  }
+}
+
   @container main (min-width: 600px) {
   .discipleship {
     position: relative;

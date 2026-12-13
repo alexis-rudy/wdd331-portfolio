@@ -9,7 +9,7 @@
 
       .st0, .st1 {
         fill: none;
-        stroke: #0076c6;
+        stroke: currentColor;
         stroke-miterlimit: 10;
         stroke-width: 2.5px;
       }

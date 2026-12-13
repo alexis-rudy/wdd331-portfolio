@@ -66,7 +66,7 @@
         --secondaryButtonTextColor: light-dark(#ffffff, #101010);
 
         --live: #ee0120;
-        --gray: #d4d4d4;
+        --gray: light-dark(#d4d4d4, #252525);
         --white: #ffffff;
         --black: #000000;
         --error: #ee0120;
@@ -114,14 +114,6 @@
     --shadow-md: 0 4px 6px var(--shadow-color);
   }
 
-      /* Switch to dark mode */
-    html:has(input[name="theme-preference"][value="dark"]:checked) {
-      color-scheme: dark;
-    }
-
-    /* User chose system and OS is dark */
-    @media (prefers-color-scheme: dark) {
-      html:has(input[name="theme-preference"][value="system"]:checked) {
-        color-scheme: dark;
-      }
-    }
+html:has(input[name="theme-preference"][value="dark"]:checked) {
+    color-scheme: dark;
+}
