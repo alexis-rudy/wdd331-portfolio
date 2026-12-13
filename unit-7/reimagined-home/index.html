@@ -15,32 +15,14 @@
           <li><button class="primary">Apply</button></li>
           <li><button class="secondary">Request More Info</button></li>
         </ul>
-        <details class="theme-menu">
-          <summary class="theme-control">
-            <span class="visually-hidden"></span>
-          </summary>
-          <div
-            class="theme-extra"
-            role="group"
-            aria-label="Choose color scheme">
-            <label class="theme-control theme-pick" data-theme-pick="light">
-              <input type="radio" name="theme-preference" value="light" />
-              <span aria-hidden="true">&#9788;</span>
-            </label>
-            <!-- <label class="theme-control theme-pick" data-theme-pick="dark">
-              <input name="theme-preference" type="radio" value="dark" />
-              <span aria-hidden="true">&#127766;</span>
-            </label> -->
-            <label
-              class="theme-control theme-pick"
-              data-theme-pick="system"
-              checked>
-              <input name="theme-preference" type="radio" value="system" />
-              <span aria-hidden="true">&#127766;</span>
-
-            </label>
-          </div>
-        </details>
+        <input
+          class="theme-toggle"
+          type="checkbox"
+          name="theme-preference"
+          value="dark"
+          role="switch"
+          aria-label="Dark mode"
+        />
         <!-- <div class="more-button">
           <button aria-expanded="false" aria-controls="more-menu">
             <span class="visually-hidden">More</span>
@@ -144,11 +126,11 @@
         <li><a href="#">Employment</a></li>
         <li><a href="#">Give to BYU-Idaho</a></li>
       </ul>
-      <ul class="social-media icon">
-        <li><a href="#"><svg class="icon" aria-hidden="true"><use href="assets/assets/svg/facebook.svg"/></svg></a></li>
-        <li><a href="#"><svg class="icon" aria-hidden="true"><use href="assets/assets/svg/twitter.svg"/></svg></a></li>
-        <li><a href="#"><svg class="icon" aria-hidden="true"><use href="assets/assets/svg/instagram.svg"/></svg></a></li>
-        <li><a href="#"><svg class="icon" aria-hidden="true"><use href="assets/assets/svg/youtube.svg"/></svg></a></li>
+      <ul class="social-media">
+        <li><a href="#"><svg class="footer-icon" aria-hidden="true"><use href="assets/assets/svg/facebook.svg"/></svg></a></li>
+        <li><a href="#"><svg class="footer-icon" aria-hidden="true"><use href="assets/assets/svg/twitter.svg"/></svg></a></li>
+        <li><a href="#"><svg class="footer-icon" aria-hidden="true"><use href="assets/assets/svg/instagram.svg"/></svg></a></li>
+        <li><a href="#"><svg class="footer-icon" aria-hidden="true"><use href="assets/assets/svg/youtube.svg"/></svg></a></li>
       </ul>
       <h4>This is a student project, not an official BYU-Idaho website.</h4>
     </footer>

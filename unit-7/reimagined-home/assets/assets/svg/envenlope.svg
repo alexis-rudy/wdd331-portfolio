@@ -5,7 +5,7 @@
     <style>
       .st0 {
         fill: none;
-        stroke: #006eb6;
+        stroke: currentColor;
         stroke-miterlimit: 10;
         stroke-width: 2.5px;
       }
