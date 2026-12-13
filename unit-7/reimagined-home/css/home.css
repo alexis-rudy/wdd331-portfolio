@@ -76,26 +76,9 @@ html:has(input[name="theme-preference"][value="dark"]:checked) .quick-links {
   }
 }
 
-  @container main (min-width: 600px) {
-  .discipleship {
-    position: relative;
-    z-index: 1;
-  }
-}
 .discipleship {
-  display: flex;
-  flex-direction: column;
-  gap: var(--spacing-small);
-  padding: var(--spacing-lg);
   color: var(--primaryTextColor);
   background-color: var(--secondaryColor);
-  margin: calc(var(--spacing-lg) * 2);
-  img {
-    max-width: 100%;
-    height: auto;
-    position: relative;
-    top: -50px;
-    }
   h3 {
     font-size: var(--font-size-heading);
     line-height: var(--line-height-heading);
@@ -110,9 +93,6 @@ html:has(input[name="theme-preference"][value="dark"]:checked) .quick-links {
   }
 }
 .to-do {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%)));
-  grid-template-rows: 200px repeat(2, fit-content);
   h3 {
     font-size: var(--font-size-heading);
     line-height: var(--line-height-heading);
@@ -120,25 +100,11 @@ html:has(input[name="theme-preference"][value="dark"]:checked) .quick-links {
     padding: var(--spacing-small);
     text-align: center;
   }
-  @supports (grid-template-rows: subgrid) {
-    .card {
-        display: grid;
-        grid-row: span 3;
-        grid-template-rows: subgrid;
-        }
-      }
+
   .card {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    padding: var(--spacing-md);
     border: 1px solid var(--color-border);
     border-radius: var(--radius-md);
     box-shadow: var(--shadow-level-2);
     background-color: var(--backgroundColor);
-    img {
-      max-width: 100%;
-      height: auto;
-    }
   }
 }

@@ -18,14 +18,15 @@ body {
       width: 100%;
       padding: 0 var(--spacing-md);
       display: flex;
-      justify-content: space-between;
+      justify-content: flex-end;
       align-items: center;
+      gap: var(--spacing-md);
     }
   }
   main {
     flex: 1;
-    max-width: 64rem;
     width: 100%;
+    container: page / inline-size;
   }
 }
 
@@ -51,5 +52,102 @@ body {
     flex-direction: column;
     justify-content: center;
     padding-right: var(--spacing-lg);
+  }
+}
+
+.discipleship {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-small);
+  padding: var(--spacing-lg);
+  margin: calc(var(--spacing-lg) * 2);
+
+  img {
+    max-width: 100%;
+    height: auto;
+    position: relative;
+    top: -50px;
+  }
+}
+
+@container page (min-width: 600px) {
+  .discipleship {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas:
+      "image heading"
+      "image description"
+      "image learn"
+      "image schedule";
+    align-items: center;
+    margin: calc(var(--spacing-lg) * 4) auto;
+    width: 70%;
+  }
+
+  .discipleship-image {
+    grid-area: image;
+    position: relative;
+    top: 0;
+    left: -10%;
+    width: 110%;
+    max-width: none;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .discipleship > h3 {
+    grid-area: heading;
+  }
+
+  .discipleship > p {
+    grid-area: description;
+  }
+
+  .discipleship > a:first-of-type {
+    grid-area: learn;
+  }
+
+  .discipleship > a:last-of-type {
+    grid-area: schedule;
+  }
+}
+
+.to-do {
+  display: grid;
+  width: 100%;
+  max-width: 72rem;
+  margin-inline: auto;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr));
+  grid-template-rows: auto repeat(4, auto);
+  gap: var(--spacing-md);
+  padding: var(--spacing-lg);
+  justify-content: center;
+
+  > h3 {
+    grid-column: 1 / -1;
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    justify-self: center;
+    width: min(100%, 32rem);
+    padding: var(--spacing-md);
+
+    img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+  }
+
+  @supports (grid-template-rows: subgrid) {
+    .card {
+      display: grid;
+      grid-row: span 4;
+      grid-template-rows: subgrid;
+    }
   }
 }
