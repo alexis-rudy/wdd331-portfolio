@@ -1,0 +1,128 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 42rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  color: #202124;
+  font-family: system-ui, sans-serif;
+}
+
+.page-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.page-header > a {
+  color: #2457a6;
+  font-weight: 600;
+}
+
+.scheme-toggle {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin: 0;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #c7cbd1;
+  border-radius: 0.5rem;
+}
+
+.scheme-toggle label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+h1 {
+  margin-bottom: 1.25rem;
+}
+
+.scheme-demo {
+  display: grid;
+  gap: 0.5rem;
+  padding: 1.25rem;
+  border: 1px solid light-dark(#c7cbd1, #4b5563);
+  border-radius: 0.75rem;
+  background: light-dark(#ffffff, #1f2937);
+  color: light-dark(#202124, #f9fafb);
+  color-scheme: dark light;
+}
+
+.scheme-demo > label {
+  margin-top: 0.5rem;
+  font-weight: 600;
+}
+
+.scheme-demo > label:has(input[type="checkbox"]),
+.scheme-demo > div label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.scheme-demo input:not([type="checkbox"], [type="radio"], [type="range"], [type="color"]),
+.scheme-demo select,
+.scheme-demo textarea {
+  width: 100%;
+  min-height: 2.5rem;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid color-mix(in srgb, FieldText 30%, Field);
+  border-radius: 0.35rem;
+  background: Field;
+  color: FieldText;
+  font: inherit;
+}
+
+.scheme-demo input[type="color"] {
+  width: 3rem;
+  height: 2.5rem;
+  padding: 0.2rem;
+}
+
+.scheme-demo input[type="range"] {
+  width: 100%;
+  margin: 0.5rem 0;
+}
+
+.scheme-demo > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+}
+
+.scheme-demo textarea {
+  min-height: 7rem;
+  resize: vertical;
+}
+
+.scheme-demo button {
+  justify-self: start;
+  margin-top: 0.75rem;
+  padding: 0.6rem 1rem;
+  border: 0;
+  border-radius: 0.35rem;
+  background: #2457a6;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid #2457a6;
+  outline-offset: 2px;
+}
+
+body:has(input[name="sd-scheme"][value="light"]:checked) .scheme-demo {
+  color-scheme: light;
+}
+
+body:has(input[name="sd-scheme"][value="dark"]:checked) .scheme-demo {
+  color-scheme: dark;
+}

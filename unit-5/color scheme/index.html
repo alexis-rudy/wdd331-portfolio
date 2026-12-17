@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Color Scheme Demo" />
+    <!-- Meta tag: applied before CSS loads -->
+    <meta name="color-scheme" content="light dark" />
+    <title>Color Scheme Demo</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <a href="../../index.html">Home</a>
+      <fieldset class="scheme-toggle">
+        <legend>Color scheme</legend>
+        <label><input type="radio" name="sd-scheme" value="system" checked /> System</label>
+        <label><input type="radio" name="sd-scheme" value="light" /> Light</label>
+        <label><input type="radio" name="sd-scheme" value="dark" /> Dark</label>
+      </fieldset>
+    </header>
+
+    <main>
+      <h1>Color Scheme Demo</h1>
+      <form class="scheme-demo">
+        <label for="sd-name">Name</label>
+        <input type="text" id="sd-name" placeholder="Your name" />
+
+        <label for="sd-email">Email</label>
+        <input type="email" id="sd-email" placeholder="you@example.com" />
+
+        <label for="sd-date">Date</label>
+        <input type="date" id="sd-date" />
+
+        <label for="sd-color">Favorite color</label>
+        <input type="color" id="sd-color" value="#006eb6" />
+
+        <label for="sd-range">Volume</label>
+        <input type="range" id="sd-range" min="0" max="100" value="50" />
+
+        <label for="sd-select">Category</label>
+        <select id="sd-select">
+          <option>Design</option>
+          <option>Development</option>
+          <option>Research</option>
+        </select>
+
+        <label>
+          <input type="checkbox" checked />
+          Subscribe to updates
+        </label>
+
+        <div>
+          <label><input type="radio" name="sd-size" checked /> Small</label>
+          <label><input type="radio" name="sd-size" /> Medium</label>
+          <label><input type="radio" name="sd-size" /> Large</label>
+        </div>
+
+        <label for="sd-msg">Message</label>
+        <textarea id="sd-msg" placeholder="Write something..."></textarea>
+
+        <button type="button">Submit</button>
+      </form>
+    </main>
+  </body>
+</html>
